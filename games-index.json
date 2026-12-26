@@ -203,5 +203,12 @@
     "languages": ["en","de"],
     "addedAt": "2026-10-26",
     "new": true
+  },
+  {
+    "name": "shackleton-base",
+    "title": "Shackleton Base",
+    "languages": ["en","de"],
+    "addedAt": "2026-12-26",
+    "new": true
   }
 ]
